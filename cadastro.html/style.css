@@ -1,0 +1,12 @@
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cadastro-box,
+.login-box {
+    width: 100%;
+    max-width: 500px;
+}
